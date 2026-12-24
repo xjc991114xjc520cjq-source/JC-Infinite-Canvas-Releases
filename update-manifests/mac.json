@@ -1,5 +1,20 @@
 [
   {
+    "prerelease": false,
+    "html_url": "https://github.com/xjc991114xjc520cjq-source/JC-Infinite-Canvas-Releases/releases/tag/mac-v3.1.70-mac.16",
+    "assets": [
+      {
+        "name": "InfiniteCanvas-3.1.70-mac.16-arm64.dmg",
+        "browser_download_url": "https://github.com/xjc991114xjc520cjq-source/JC-Infinite-Canvas-Releases/releases/download/mac-v3.1.70-mac.16/InfiniteCanvas-3.1.70-mac.16-arm64.dmg",
+        "digest": "sha256:6231d57b849989c10030dce8d4ccd297f02c5dd7615917b8dc4b72fd60cb19c5",
+        "size": 123085000
+      }
+    ],
+    "draft": false
+  },
+  {
+    "prerelease": false,
+    "html_url": "https://github.com/xjc991114xjc520cjq-source/JC-Infinite-Canvas-Releases/releases/tag/mac-v3.1.69-mac.15",
     "assets": [
       {
         "name": "InfiniteCanvas-3.1.69-mac.15-arm64.dmg",
@@ -8,11 +23,11 @@
         "size": 123086854
       }
     ],
-    "draft": false,
-    "prerelease": false,
-    "html_url": "https://github.com/xjc991114xjc520cjq-source/JC-Infinite-Canvas-Releases/releases/tag/mac-v3.1.69-mac.15"
+    "draft": false
   },
   {
+    "prerelease": false,
+    "html_url": "https://github.com/xjc991114xjc520cjq-source/JC-Infinite-Canvas-Releases/releases/tag/mac-v3.1.67-mac.14",
     "assets": [
       {
         "name": "InfiniteCanvas-3.1.67-mac.14-arm64.dmg",
@@ -21,11 +36,11 @@
         "size": 124364698
       }
     ],
-    "draft": false,
-    "prerelease": false,
-    "html_url": "https://github.com/xjc991114xjc520cjq-source/JC-Infinite-Canvas-Releases/releases/tag/mac-v3.1.67-mac.14"
+    "draft": false
   },
   {
+    "prerelease": false,
+    "html_url": "https://github.com/xjc991114xjc520cjq-source/JC-Infinite-Canvas-Releases/releases/tag/mac-v3.1.65-mac.13",
     "assets": [
       {
         "name": "InfiniteCanvas-3.1.65-mac.13-arm64.dmg",
@@ -34,11 +49,11 @@
         "size": 124357735
       }
     ],
-    "draft": false,
-    "prerelease": false,
-    "html_url": "https://github.com/xjc991114xjc520cjq-source/JC-Infinite-Canvas-Releases/releases/tag/mac-v3.1.65-mac.13"
+    "draft": false
   },
   {
+    "prerelease": false,
+    "html_url": "https://github.com/xjc991114xjc520cjq-source/JC-Infinite-Canvas-Releases/releases/tag/mac-v3.1.64-mac.12",
     "assets": [
       {
         "name": "InfiniteCanvas-3.1.64-mac.12-arm64.dmg",
@@ -47,11 +62,11 @@
         "size": 124370383
       }
     ],
-    "draft": false,
-    "prerelease": false,
-    "html_url": "https://github.com/xjc991114xjc520cjq-source/JC-Infinite-Canvas-Releases/releases/tag/mac-v3.1.64-mac.12"
+    "draft": false
   },
   {
+    "prerelease": false,
+    "html_url": "https://github.com/xjc991114xjc520cjq-source/JC-Infinite-Canvas-Releases/releases/tag/mac-v3.1.62-mac.11",
     "assets": [
       {
         "name": "InfiniteCanvas-3.1.62-mac.11-arm64.dmg",
@@ -60,11 +75,11 @@
         "size": 124359984
       }
     ],
-    "draft": false,
-    "prerelease": false,
-    "html_url": "https://github.com/xjc991114xjc520cjq-source/JC-Infinite-Canvas-Releases/releases/tag/mac-v3.1.62-mac.11"
+    "draft": false
   },
   {
+    "prerelease": false,
+    "html_url": "https://github.com/xjc991114xjc520cjq-source/JC-Infinite-Canvas-Releases/releases/tag/mac-v3.1.61-mac.9",
     "assets": [
       {
         "name": "InfiniteCanvas-3.1.61-mac.9-arm64.dmg",
@@ -73,11 +88,11 @@
         "size": 124361379
       }
     ],
-    "draft": false,
-    "prerelease": false,
-    "html_url": "https://github.com/xjc991114xjc520cjq-source/JC-Infinite-Canvas-Releases/releases/tag/mac-v3.1.61-mac.9"
+    "draft": false
   },
   {
+    "prerelease": false,
+    "html_url": "https://github.com/xjc991114xjc520cjq-source/JC-Infinite-Canvas-Releases/releases/tag/mac-v3.1.61-mac.8",
     "assets": [
       {
         "name": "InfiniteCanvas-3.1.61-mac.8-arm64.dmg",
@@ -86,11 +101,11 @@
         "size": 124321814
       }
     ],
-    "draft": false,
-    "prerelease": false,
-    "html_url": "https://github.com/xjc991114xjc520cjq-source/JC-Infinite-Canvas-Releases/releases/tag/mac-v3.1.61-mac.8"
+    "draft": false
   },
   {
+    "prerelease": false,
+    "html_url": "https://github.com/xjc991114xjc520cjq-source/JC-Infinite-Canvas-Releases/releases/tag/mac-v3.1.61-mac.7",
     "assets": [
       {
         "name": "InfiniteCanvas-3.1.61-mac.7-arm64.dmg",
@@ -99,11 +114,11 @@
         "size": 124321890
       }
     ],
-    "draft": false,
-    "prerelease": false,
-    "html_url": "https://github.com/xjc991114xjc520cjq-source/JC-Infinite-Canvas-Releases/releases/tag/mac-v3.1.61-mac.7"
+    "draft": false
   },
   {
+    "prerelease": false,
+    "html_url": "https://github.com/xjc991114xjc520cjq-source/JC-Infinite-Canvas-Releases/releases/tag/mac-v3.1.61-mac.6",
     "assets": [
       {
         "name": "InfiniteCanvas-3.1.61-mac.6-arm64.dmg",
@@ -112,11 +127,11 @@
         "size": 124312039
       }
     ],
-    "draft": false,
-    "prerelease": false,
-    "html_url": "https://github.com/xjc991114xjc520cjq-source/JC-Infinite-Canvas-Releases/releases/tag/mac-v3.1.61-mac.6"
+    "draft": false
   },
   {
+    "prerelease": false,
+    "html_url": "https://github.com/xjc991114xjc520cjq-source/JC-Infinite-Canvas-Releases/releases/tag/mac-v3.1.61-mac.10",
     "assets": [
       {
         "name": "InfiniteCanvas-3.1.61-mac.10-arm64.dmg",
@@ -125,8 +140,6 @@
         "size": 124361662
       }
     ],
-    "draft": false,
-    "prerelease": false,
-    "html_url": "https://github.com/xjc991114xjc520cjq-source/JC-Infinite-Canvas-Releases/releases/tag/mac-v3.1.61-mac.10"
+    "draft": false
   }
 ]
